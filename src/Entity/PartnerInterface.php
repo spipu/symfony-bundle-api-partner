@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\ApiPartnerBundle\Entity;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 interface PartnerInterface extends EntityInterface
 {

@@ -16,7 +16,7 @@ namespace Spipu\ApiPartnerBundle\Entity;
 use DateTimeImmutable;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 /**
  * @SuppressWarnings(PMD.TooManyFields)

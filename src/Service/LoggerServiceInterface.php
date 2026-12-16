@@ -16,7 +16,7 @@ namespace Spipu\ApiPartnerBundle\Service;
 use Spipu\ApiPartnerBundle\Model\Context;
 use Spipu\ApiPartnerBundle\Model\Request;
 use Spipu\ApiPartnerBundle\Model\Response;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 interface LoggerServiceInterface
 {
